@@ -29,4 +29,4 @@ These commands were supplied with the collected React Bits bundles. They are als
 
 [[FlipCard]] did not include an install command in the pasted material. The older dump-derived component notes, including [[Expandable screen (waitlist)]], also did not include React Bits CLI commands.
 
-Hero, Cutout card, and Pill nav reference notes live in `Components/`, with their original `.tsx` sources in `Components/_source/`. See [[README]] for the folder map.
+Hero, Cutout card, and Pill nav reference notes live in `Components/`, with their original `.tsx` sources in `Components/_source/`. See [[02 Projects/Software/Shared/UI library/README]] for the folder map.

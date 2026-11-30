@@ -16,22 +16,20 @@ Milk
 *_GROCERIES FOR MY PRINCE*_
 1. Exercise books
 2. ⁠Pens, Pencils, ruler, erasers
-3. ⁠soap [(for bathing 10)and washing (powder and tablets)]
-4. Tooth brush 
-5. ⁠Colgate 
-6. ⁠shavers
-7. ⁠tissues (18)
-8. ⁠salt
-9. ⁠spices 
-10. ⁠cornflakes (1)
-11. ⁠milk (2)
-12. ⁠sugar (2 or 3(
-13. ⁠squash (2)
+3. ⁠Bathing soap 4-3000
+4. Washing soap
+5. Tooth brush 
+6. ⁠Colgate -5000
+7. ⁠shavers
+8. ⁠tissues -6000
+9. ⁠salt
+10. ⁠spices 
+11. ⁠cornflakes (1)-20000/ jungle oats even better
+12. ⁠sugar (3)
+13. ⁠squash (1)
 14. ⁠rice ( 10kg)
-15. ⁠macaroni (4)
-16. ⁠spaghetti (4)
-17. ⁠roll-on
-18. ⁠perfume
-19. ⁠Doom
-20. New clothes 😬, bedding’s, shoes or underwear’s 
-21. ⁠junk foods
+15. ⁠spaghetti (4)
+16. ⁠roll-on
+17. ⁠perfume
+18. Margarine-11000
+19. Cooking Oil

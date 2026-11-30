@@ -11,7 +11,7 @@ One page, top to bottom, for the fuel status app. "Fuelwise" is a working name.
 
 Live design: https://claude.ai/artifact/KWZPB7J7HLnJAGq753AJTi (private, only I can open it). Screenshot it and save it in `_Attachments` for a copy that stays with the vault.
 
-Back to [[HOW TO MAKE UI]].
+Back to [[How to make UI]].
 
 ## Sections
 
@@ -97,7 +97,7 @@ Not used: Midday, Alden, Area and Fashionise. The page is plain markup that copi
 
 ## To rebuild or change it
 
-Give Claude this note, [[Cutout card]], [[Pill nav]], [[Hero]] and [[UI style]], with the prompt from [[HOW TO MAKE UI]].
+Give Claude this note, [[Cutout card]], [[Pill nav]], [[Hero]] and [[UI style]], with the prompt from [[How to make UI]].
 
 ## Still to fill in
 

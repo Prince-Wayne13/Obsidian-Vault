@@ -24,7 +24,7 @@ SORT status ASC, name ASC
 | Fuel style | [[Fuel style]] | written by hand in this vault |
 | UI style | [[UI style]] | written by hand in this vault |
 
-CSS sources stay unchanged in `Styles/_source/`; see [[README#Library folder map]] for the file map. Component notes live in `Components/`, their source files live in `Components/_source/`, and page patterns live in `Layouts/`.
+CSS sources stay unchanged in `Styles/_source/`; see [[04 Life/README#Library folder map]] for the file map. Component notes live in `Components/`, their source files live in `Components/_source/`, and page patterns live in `Layouts/`.
 
 ## Adding a style
 

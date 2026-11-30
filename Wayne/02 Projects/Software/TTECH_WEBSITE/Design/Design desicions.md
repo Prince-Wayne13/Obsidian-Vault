@@ -135,6 +135,6 @@ When you say go, I will update the requirements document with these:
 
 ## 7. Font library and pairings
 
-Moved to [[02 Projects/Software/_Shared/UI library/Tokens/Design tokens]].
+Moved to [[Design tokens]].
 
 (See the tokens file for the full font library and pairings.)

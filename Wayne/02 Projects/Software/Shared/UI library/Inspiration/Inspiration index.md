@@ -53,6 +53,11 @@ To promote a reference, create a component note from [[UI component]] and fill i
 
 1 picture(s) · feel: gentle, bold
 
+## T-Tech UI sample 1 screens (high priority) #priority/high
+[[T-Tech UI screenshots - AI prompts]]
+![[home-desktop-montserrat-charter.png|260]]
+18 picture(s) · feel: calm, editorial, flat · tags: #ui-inspo #layout-inspo · only the home desktop is a maybe for the T-Tech print shop
+
 ## All notes (Dataview)
 
 ```dataview

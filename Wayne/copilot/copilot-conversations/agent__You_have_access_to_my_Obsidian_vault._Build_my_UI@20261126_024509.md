@@ -195,7 +195,7 @@ Validation passed: frontmatter exists, component notes have valid code fences, a
   - [[Tetris grid]]
   - [[Area landing page]]
   - [[Fashionise blog]]
-- [[UI library/Tokens/Design tokens]] — semantic token options, palettes, typography, spacing, radii, motion, and conflicts.
+- [[Design tokens]] — semantic token options, palettes, typography, spacing, radii, motion, and conflicts.
 - `UI library/Inspiration/` — created for future visual references.
 - `UI library/_raw/` — created but left untouched and empty.
 

@@ -39,7 +39,7 @@ Those five are the same dump-derived notes as group 1. Per your own README rule 
 
 Thirteen React Bits notes say `missing: none recorded` — that means unverified, not confirmed. Their `.jsx`/`.css` pairs are in `_source/react-bits/`, so they're probably fine, but only [[LetterGlitch]] is provably short a file.
 
-So the short answer: fix the five dump-derived notes (or four, if you count Popover/Floating/Expandable/Onboarding/Wizard as the set), add `@/lib/utils` and `button` as primitives, and grab the LetterGlitch CSS. Then update the "Missing primitives" list in [[README]] and the `missing` column in [[Component index]].
+So the short answer: fix the five dump-derived notes (or four, if you count Popover/Floating/Expandable/Onboarding/Wizard as the set), add `@/lib/utils` and `button` as primitives, and grab the LetterGlitch CSS. Then update the "Missing primitives" list in [[04 Life/README]] and the `missing` column in [[Component index]].
 
 Want me to do that — fill the five metadata fields, add the missing-primitives notes, and refresh the README/index?
 <!-- copilot-message {"tools":["read (read): 02 Projects/Software/_Shared/UI library/Components/Hero.md","glob (search)","grep (search): 02 Projects/Software/_Shared/UI library","read (read): 02 Projects/Software/_Shared/UI library/README.md","read (read): 02 Projects/Software/_Shared/UI library/Component index.md","read (read): 02 Projects/Software/_Shared/UI library/Components/Floating panel.md","grep (search): 02 Projects/Software/_Shared/UI library/Components"]} -->

@@ -1,4 +1,4 @@
-﻿---
+---
 type: ui-component
 name: LetterGlitch
 status: raw

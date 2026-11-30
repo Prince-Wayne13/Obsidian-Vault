@@ -1,4 +1,4 @@
-﻿---
+---
 type: ui-component
 name: SpotlightCard
 status: raw
