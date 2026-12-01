@@ -7,16 +7,16 @@ The map of this vault. If a note's home is unclear, put it in `00 Inbox` and sor
 
 ## Folders
 
-| Folder | What lives here |
-|---|---|
-| `00 Inbox` | New and unsorted notes. Empty it often. |
-| `01 Daily` | One note per day, named `YYYY-MM-DD`. |
-| `02 Projects` | Active work: `01 Software` and `02 Hardware`. |
-| `03 Ideas` | Ideas that are not projects yet. |
-| `04 Life` | Personal material: documents, groceries, checklists. |
-| `05 School` | Courses and academic projects. |
-| `06 Resources` | Things I look up: websites, prompts, guides. |
-| `99 Archive` | Finished or obsolete material. Archive, do not delete. |
+| Folder         | What lives here                                        |
+| -------------- | ------------------------------------------------------ |
+| `00 Inbox`     | New and unsorted notes. Empty it often.                |
+| `01 Daily`     | One note per day, named `YYYY-MM-DD`.                  |
+| `02 Projects`  | Active work: `01 Software` and `02 Hardware`.          |
+| `03 Ideas`     | Ideas that are not projects yet.                       |
+| `04 Life`      | Personal material: documents, groceries, checklists.   |
+| `05 School`    | Courses and academic projects.                         |
+| `06 Resources` | Things I look up: websites, prompts, guides.           |
+| `99 Archive`   | Finished or obsolete material. Archive, do not delete. |
 
 `_Templates`, `_Attachments` and `copilot` are system folders that plugins depend on. Leave their names alone.
 
