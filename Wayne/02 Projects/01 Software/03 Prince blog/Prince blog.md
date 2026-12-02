@@ -2,7 +2,7 @@
 type: software-project
 status: concept
 ---
-
+![[prince-blog.html]]
 # Prince blog — Project hub
 
 ## Goal
